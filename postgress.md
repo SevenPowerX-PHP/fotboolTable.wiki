@@ -20,5 +20,6 @@
 
 Заполняем таблицу добавляем Группа А и Группа B
 
-`INSERT INTO groups(name) VALUES ('A');
-INSERT INTO groups(name) VALUES ('B');`
+`INSERT INTO groups(name) VALUES ('A');`
+
+`INSERT INTO groups(name) VALUES ('B');`
