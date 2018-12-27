@@ -4,4 +4,5 @@
 `psql -U postgres`
 
 Создаём базу
+
 `CREATE DATABASE fotball;`
