@@ -11,7 +11,7 @@
 
 `\c football;`
 
-Создаём таблицу 
+Создаём таблицу Groups
 
 `CREATE TABLE Groups(
   Id serial NOT NULL PRIMARY KEY,
@@ -35,3 +35,12 @@
 `INSERT INTO groups VALUES (DEFAULT,'G');`
 
 `INSERT INTO groups VALUES (DEFAULT,'H');`
+
+Создаём таблицу Comands
+
+`CREATE TABLE Commands(
+  Id serial NOT NULL,
+  Id_group integer NOT NULL ,
+  Country char(50),
+  info text
+);`
