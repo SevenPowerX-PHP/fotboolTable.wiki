@@ -3,6 +3,7 @@
 
 `psql -U postgres`
 
+Всё.
 
 `psql -U username -d myDataBase -a -f myInsertFile `
 
