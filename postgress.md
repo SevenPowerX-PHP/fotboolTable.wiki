@@ -44,3 +44,10 @@
   Country char(50),
   info text
 );`
+
+Добавляем команды в таблицу commands
+
+`INSERT INTO commands VALUES (DEFAULT, 1, 'Россия', 'Зборная России по Футболу капитан Такой-то.');`
+
+Проверяем вставленные данные
+`SELECT * from commands;`
