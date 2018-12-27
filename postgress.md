@@ -18,8 +18,14 @@
   Name varchar(1)
 );`
 
-Заполняем таблицу добавляем Группа А и Группа B
+Заполняем таблицу добавляем c Группа А и Группа B
 
 `INSERT INTO groups(name) VALUES ('A');`
 
 `INSERT INTO groups(name) VALUES ('B');`
+`INSERT INTO groups(name) VALUES ('C');`
+`INSERT INTO groups(name) VALUES ('D');`
+`INSERT INTO groups(name) VALUES ('E');`
+`INSERT INTO groups VALUES (DEFAULT,'F');`
+`INSERT INTO groups VALUES (DEFAULT,'G');`
+`INSERT INTO groups VALUES (DEFAULT,'H');`
