@@ -6,3 +6,7 @@
 Создаём базу
 
 `CREATE DATABASE fotball;`
+
+Переходим в базу football
+
+`\c football;`
